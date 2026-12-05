@@ -1,0 +1,25 @@
+{
+  "tax_year": 2026,
+  "region": "48",
+  "family_size": 1,
+  "filing_status": "single",
+  "household_income": 30000,
+  "months": [
+    {"enrollment_premium": 550, "slcsp": 600, "aptc": 400},
+    {"enrollment_premium": 550, "slcsp": 600, "aptc": 400},
+    {"enrollment_premium": 550, "slcsp": 600, "aptc": 400},
+    {"enrollment_premium": 550, "slcsp": 600, "aptc": 400},
+    {"enrollment_premium": 550, "slcsp": 600, "aptc": 400},
+    {"enrollment_premium": 550, "slcsp": 600, "aptc": 400},
+    {"enrollment_premium": 550, "slcsp": 600, "aptc": 400},
+    {"enrollment_premium": 550, "slcsp": 600, "aptc": 400},
+    {"enrollment_premium": 550, "slcsp": 600, "aptc": 400},
+    {"enrollment_premium": 550, "slcsp": 600, "aptc": 400},
+    {"enrollment_premium": 550, "slcsp": 600, "aptc": 400},
+    {"enrollment_premium": 550, "slcsp": 600, "aptc": 400}
+  ],
+  "stated": {
+    "line4": 15650,
+    "line5": 192
+  }
+}

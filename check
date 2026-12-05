@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+export PYTHONDONTWRITEBYTECODE=1
+python3 -B -m unittest discover -s tests -t .
+python3 -B -m ptc_reconcile_check --self-check
+if find . -type d -name __pycache__ -print -quit | grep -q .; then
+  printf '%s\n' 'Unexpected __pycache__ directory' >&2
+  exit 1
+fi
