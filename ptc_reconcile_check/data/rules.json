@@ -1,0 +1,23 @@
+{
+  "as_of": "2026-12-03",
+  "years": {
+    "2025": {
+      "poverty_source": "Instructions for Form 8962 (2025), Tables 1-1, 1-2 and 1-3",
+      "poverty": {"48": {"base": 15060, "step": 5380}, "AK": {"base": 18810, "step": 6730}, "HI": {"base": 17310, "step": 6190}},
+      "figure_source": "Instructions for Form 8962 (2025), Table 2; band endpoints chosen because they reproduce all 250 printed rows",
+      "figure_low_max": 150, "figure_low": "0.0000", "figure_top_min": 400, "figure_top": "0.0850",
+      "bands": [[150, 200, "0", "2"], [200, 250, "2", "4"], [250, 300, "4", "6"], [300, 400, "6", "8.5"]],
+      "table5_source": "Instructions for Form 8962 (2025), Table 5",
+      "table5": [[200, 375, 750], [300, 975, 1950], [400, 1625, 3250]]
+    },
+    "2026": {
+      "poverty_source": "Instructions for Form 8962 (2026) DRAFT, Tables 1-1, 1-2 and 1-3 (2025 HHS poverty guidelines)",
+      "poverty": {"48": {"base": 15650, "step": 5500}, "AK": {"base": 19550, "step": 6880}, "HI": {"base": 17990, "step": 6330}},
+      "figure_source": "Rev. Proc. 2025-25 section 3.01; Instructions for Form 8962 (2026) DRAFT, Table 2",
+      "figure_low_max": 132, "figure_low": "0.0210", "figure_top_min": 300, "figure_top": "0.0996",
+      "bands": [[133, 150, "3.14", "4.19"], [150, 200, "4.19", "6.60"], [200, 250, "6.60", "8.44"], [250, 300, "8.44", "9.96"]],
+      "table5_source": "Instructions for Form 8962 (2026) DRAFT, What's New: repayment limitation eliminated; draft form lines 28 and 29 reserved",
+      "table5": null
+    }
+  }
+}

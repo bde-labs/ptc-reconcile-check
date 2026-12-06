@@ -1,0 +1,48 @@
+{
+  "tax_year": 2026,
+  "region": "48",
+  "family_size": 1,
+  "filing_status": "single",
+  "household_income": 30000,
+  "months": [
+    {"enrollment_premium": 550, "slcsp": 600, "aptc": 400},
+    {"enrollment_premium": 550, "slcsp": 600, "aptc": 400},
+    {"enrollment_premium": 550, "slcsp": 600, "aptc": 400},
+    {"enrollment_premium": 550, "slcsp": 600, "aptc": 400},
+    {"enrollment_premium": 550, "slcsp": 600, "aptc": 400},
+    {"enrollment_premium": 550, "slcsp": 600, "aptc": 400},
+    {"enrollment_premium": 550, "slcsp": 600, "aptc": 400},
+    {"enrollment_premium": 550, "slcsp": 600, "aptc": 400},
+    {"enrollment_premium": 550, "slcsp": 600, "aptc": 400},
+    {"enrollment_premium": 550, "slcsp": 600, "aptc": 400},
+    {"enrollment_premium": 550, "slcsp": 600, "aptc": 400},
+    {"enrollment_premium": 550, "slcsp": 600, "aptc": 400}
+  ],
+  "stated": {
+    "line4": 15650,
+    "line5": 191,
+    "line7": "0.0617",
+    "line8a": 1851,
+    "line8b": 154,
+    "line24": 5352,
+    "line25": 4800,
+    "line26": 552,
+    "line27": null,
+    "line28": null,
+    "line29": null,
+    "months": [
+      {"d": 446, "e": 446},
+      {"d": 446, "e": 446},
+      {"d": 446, "e": 446},
+      {"d": 446, "e": 446},
+      {"d": 446, "e": 446},
+      {"d": 446, "e": 446},
+      {"d": 446, "e": 446},
+      {"d": 446, "e": 446},
+      {"d": 446, "e": 446},
+      {"d": 446, "e": 446},
+      {"d": 446, "e": 446},
+      {"d": 446, "e": 446}
+    ]
+  }
+}
